@@ -1,167 +1,220 @@
-# Three-Stage Discounted Cash Flow (DCF) Valuation  
-## Varun Beverages Ltd.
+# Three-Stage Discounted Cash Flow (DCF) Valuation Models
+
+This repository contains structured **Three-Stage DCF Valuation Models** built in Excel for:
+
+1. Varun Beverages Ltd. (VBL)  
+2. Indian Oil Corporation Ltd. (IOCL)  
+
+The objective of these models is to estimate the intrinsic enterprise value of each company using a lifecycle-based valuation framework and compare it with current market enterprise value to assess under/overvaluation.
 
 ---
 
-## Overview
+# Valuation Framework
 
-This project presents a structured **Three-Stage Discounted Cash Flow (DCF) valuation** of Varun Beverages Ltd. (VBL). The model captures the company’s transition from high-growth expansion to stable long-term operations.
+Both companies are valued using a Three-Stage DCF Model:
 
-The valuation framework is divided into:
+1. High Growth Phase  
+2. Moderate Growth Phase  
+3. Stable (Terminal) Growth Phase  
 
-1. High Growth Phase (2025–2029)  
-2. Moderate Growth Phase (2030–2031)  
-3. Stable Growth Phase (2032 onward)  
-
-The objective of this analysis is to estimate the intrinsic enterprise value of the company based on projected free cash flows and compare it with the prevailing market enterprise value.
+This structure captures the natural transition of a company from aggressive expansion to long-term steady-state operations.
 
 ---
 
-# Stage 1: High Growth Phase (2025–2029)
+# Company 1: Varun Beverages Ltd. (Undervalued)
 
-## Methodology
+## Business Overview
 
-Revenue projections during the high-growth period were generated using Excel’s `FORECAST()` function based on historical revenue and margin trends.
+Varun Beverages Ltd. is one of the largest PepsiCo franchisees globally, operating in India and international markets including Africa and Nepal. The company benefits from rising beverage consumption, rural penetration, and premiumization trends.
 
-## Justification
+---
 
-Varun Beverages has demonstrated strong historical growth driven by:
+## Stage 1: High Growth Phase (2025–2029)
 
-- Rising beverage consumption in India  
-- Increasing rural penetration  
-- Geographic expansion into markets such as Africa and Nepal  
+### Method Used:
+Excel `FORECAST()` function based on historical revenue and margin trends.
+
+### Rationale:
+- Strong historical revenue momentum  
+- Geographic expansion  
 - Capacity additions and backward integration  
-- Continued volume growth in PepsiCo bottling operations  
-- Urbanization and premiumization trends  
+- Operating leverage improvement  
+- Urbanization and consumption growth  
 
-The use of Excel’s forecasting function is justified because it:
-
-- Reflects historical revenue momentum  
-- Captures margin expansion and operating leverage  
-- Aligns with management expansion strategy  
-- Incorporates organic growth based on established trends  
-
-## Financial Projections
-
-- Revenue increases from ₹17,305 Cr in 2025 to ₹26,980 Cr in 2029  
-- EBIT grows from ₹4,148 Cr to ₹7,389 Cr  
-
-The improvement in EBIT reflects strong operating leverage during the expansion phase.
+### Projections:
+- Revenue grows from ₹17,305 Cr (2025) to ₹26,980 Cr (2029)  
+- EBIT increases from ₹4,148 Cr to ₹7,389 Cr  
 
 ---
 
-# Stage 2: Moderate Growth Phase (2030–2031)
+## Stage 2: Moderate Growth Phase (2030–2031)
 
-## Methodology
+### Method Used:
+Moving Average approach to smooth projections.
 
-A **Moving Average approach** was applied to project revenue and operating performance during the moderate growth phase.
-
-## Justification
-
-Following aggressive expansion, the company is expected to transition toward a mature operating phase supported by:
-
+### Rationale:
+- Market stabilization  
 - Saturation in Tier-1 cities  
-- Increased competitive intensity  
-- Margin normalization due to cost pressures  
-- Stabilization in volume growth  
+- Margin normalization  
+- Balanced, sustainable forecasting  
 
-The moving average method:
-
-- Smooths historical anomalies  
-- Avoids overly optimistic projections  
-- Reflects stabilized operating efficiency  
-- Provides balanced, sustainable forecasts  
-
-## Financial Projections
-
-- Revenue moderates to ₹24,431 Cr in 2030  
-- Revenue improves to ₹25,275 Cr in 2031  
-- EBIT adjusts to ₹6,589 Cr in 2030 and improves to ₹6,856 Cr in 2031  
-
-This phase reflects consolidation and operational efficiency rather than expansion-led growth.
+### Projections:
+- Revenue adjusts to ₹24,431 Cr (2030) and ₹25,275 Cr (2031)  
+- EBIT moderates but remains stable  
 
 ---
 
-# Stage 3: Stable Growth Phase (Terminal Phase – 2032 Onward)
+## Stage 3: Stable Growth Phase (Terminal – 2032 onward)
 
-## Terminal Growth Assumption: 5%
+### Terminal Growth Rate: 5%
 
-## Justification
-
-By 2032, Varun Beverages is assumed to reach steady-state operations with sustainable long-term growth.
-
-The 5% terminal growth rate is justified because:
-
-- It aligns with India’s long-term inflation and real GDP growth  
-- The company may continue benefiting from product innovation and exports  
-- The PepsiCo partnership supports long-term structural stability  
-- It reflects conservative and sustainable terminal assumptions  
-
-## Terminal Year Projection (2032)
-
-- Revenue: ₹26,539 Cr  
-- EBIT: ₹7,198 Cr  
-
-This stage represents operational maturity and long-term stability.
+Justified by:
+- India’s long-term GDP + inflation expectations  
+- Stable PepsiCo partnership  
+- Conservative valuation assumptions  
 
 ---
 
-# Beta Estimation and Cost of Equity
+## Beta & Cost of Equity
 
-To estimate the cost of equity under the CAPM framework, beta was calculated using historical return data.
+Beta calculated using Excel `SLOPE()` function:
 
-## Method Used
+- Dependent Variable: VBL stock returns  
+- Independent Variable: NIFTY 50 returns  
 
-- Excel `SLOPE()` function  
-- Dependent variable: VBL stock returns  
-- Independent variable: NIFTY 50 returns  
+CAPM applied:
 
-The regression-based beta measures the sensitivity of VBL’s returns to broader market movements.
-
-The calculated beta was incorporated into:
-
-> **Cost of Equity = Risk-Free Rate + Beta × Market Risk Premium**
-
-The resulting cost of equity was used to discount projected free cash flows.
+Cost of Equity = Risk-Free Rate + Beta × Market Risk Premium
 
 ---
 
-# Enterprise Value Calculation
+## Enterprise Value – Varun Beverages
 
-The Enterprise Value (EV) represents the intrinsic value of Varun Beverages based on discounted future cash flows.
+| Component | Value (₹ Cr) |
+|------------|--------------|
+| PV of High Growth | ₹10,681.84 |
+| PV of Moderate Growth | ₹5,172.41 |
+| Terminal Value (PV) | ₹2,66,610.88 |
+| **Total Enterprise Value** | **₹2,82,465.13** |
 
-## Valuation Breakdown
+Market Enterprise Value: ₹2,54,665.34 Cr  
+Implied Upside: 10.92%
 
-| Component | Value (₹ Cr) | Explanation |
-|------------|--------------|-------------|
-| PV of High Growth (2025–2029) | ₹10,681.84 | Discounted free cash flows during expansion phase |
-| PV of Moderate Growth (2030–2031) | ₹5,172.41 | Discounted free cash flows during stabilization |
-| Terminal Value (Present Value) | ₹2,66,610.88 | Value beyond 2031 assuming 5% growth |
-| **Total Enterprise Value** | **₹2,82,465.13** | Sum of all discounted values |
-
-The terminal value contributes the majority of total valuation, consistent with long-duration consumer businesses.
-
----
-
-# Market Comparison
-
-- **Market Enterprise Value:** ₹2,54,665.34 Cr  
-- **Intrinsic Enterprise Value:** ₹2,82,465.13 Cr  
-- **Implied Upside:** 10.92%  
-
-Since intrinsic value exceeds market value, the stock appears **undervalued** under base-case assumptions.
+### Conclusion:
+Intrinsic Value > Market Value  
+Varun Beverages appears **Undervalued** under base-case assumptions.
 
 ---
 
-# Conclusion
+# Company 2: Indian Oil Corporation Ltd. (Overvalued)
 
-This valuation framework captures the lifecycle progression of Varun Beverages from aggressive expansion to operational stabilization and steady-state growth.
+## Business Overview
 
-The structured three-stage DCF model ensures:
+Indian Oil Corporation Ltd. is a leading public sector oil refining and marketing company. The valuation incorporates industry cyclicality, capital intensity, and evolving macroeconomic conditions.
 
-- Realistic forecasting  
-- Conservative terminal assumptions  
-- Regression-based cost of equity estimation  
-- Alignment with macroeconomic fundamentals  
+---
 
-The analysis demonstrates disciplined assumption-building, structured financial modeling, and comprehensive valuation methodology suitable for equity research and investment analysis.
+## Key Assumptions
+
+1. Revenue grows steadily due to demand expansion and infrastructure growth.  
+2. EBIT increases with operational efficiency and favorable industry trends.  
+3. Effective tax rate of -20% reflects government support or tax incentives.  
+4. Capital expenditure remains controlled and strategic.  
+5. Negative change in working capital improves free cash flow generation.  
+6. Model assumes stable oil prices and gradual shift from high to stable growth.  
+
+---
+
+## Free Cash Flow Trend
+
+FCF increases consistently from:
+
+₹13,301 million (2025)  
+to  
+₹29,491 million (Terminal Year 2032)
+
+The steady rise in FCF indicates:
+
+- Strong operational efficiency  
+- Effective working capital management  
+- Long-term value creation potential  
+
+---
+
+## Capital Structure Assumptions
+
+| Growth Phase | Debt | Equity | Rationale |
+|--------------|------|--------|-----------|
+| High Growth | 25% | 75% | Lower leverage to support expansion and reduce risk |
+| Moderate Growth | 45% | 55% | Balanced structure for stability |
+| Stable Growth | 55% | 45% | Higher leverage supported by steady cash flows |
+
+---
+
+## Expected Market Return (Rm) Assumptions
+
+| Scenario | Expected Market Return |
+|----------|------------------------|
+| High Growth | 21% |
+| Moderate Growth | 15% |
+| Stable Growth | 11% |
+
+These reflect varying macroeconomic expansion conditions across growth phases.
+
+---
+
+## Cost of Debt Assumptions
+
+- High Growth: 11.06%  
+- Moderate Growth: 14.98%  
+- Stable Growth: 17.18%  
+
+Higher cost of debt in stable phase reflects conservative long-term financing assumptions.
+
+---
+
+## Enterprise Value – IOCL
+
+| Component | Value (₹ Mn) |
+|------------|--------------|
+| PV of High Growth | 70,562.18 |
+| PV of Moderate Growth | 26,537.28 |
+| Terminal Value (PV at T0) | 114,900.19 |
+| **Total Enterprise Value** | **326,899.84** |
+
+Market Enterprise Value: 346,681.46  
+Overvaluation: 6.05%
+
+### Conclusion:
+Intrinsic Value < Market Value  
+Indian Oil Corporation appears **Overvalued** under current assumptions.
+
+---
+
+# Comparative Insight
+
+| Company | Intrinsic vs Market | Valuation Signal |
+|----------|--------------------|------------------|
+| Varun Beverages | IV > MV | Undervalued |
+| IOCL | IV < MV | Overvalued |
+
+The contrasting outcomes demonstrate how industry dynamics, capital intensity, growth stability, and macroeconomic sensitivity significantly impact intrinsic valuation.
+
+---
+
+# Methodological Strengths
+
+- Structured Three-Stage Lifecycle Modeling  
+- CAPM-based Cost of Equity Estimation  
+- Scenario-based Market Return Assumptions  
+- Dynamic Capital Structure Modeling  
+- Conservative Terminal Growth Framework  
+- Explicit Enterprise Value vs Market Value Comparison  
+
+---
+
+# Disclaimer
+
+This model is built for academic and analytical purposes.  
+Valuation outputs are highly sensitive to assumptions regarding growth rates, discount rates, capital structure, and macroeconomic conditions.
+
